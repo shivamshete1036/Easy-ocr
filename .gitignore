@@ -1,0 +1,12 @@
+# Ignore the large AI models
+models/easyocr_weights/
+
+# Ignore Python cache and environment
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Ignore system files
+.DS_Store
+Thumbs.db
